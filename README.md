@@ -4,13 +4,13 @@
 
 I bring more than eleven years of post-residency clinical experience to physician-led, AI-assisted software design. Since October 2026, my independent work has explored the intersection of medicine, reliable agentic systems, practical automation, ethical cybersecurity, humanitarian coordination, games, and scientific computing.
 
-**OpenAI Daybreak Blue — Approved participant in AI-assisted cybersecurity research and defensive security (December 2026).** My independent Project Robin Hood work helped lead to this personal, authorized-use approval. It is not an OpenAI employment affiliation, certification, or commercial offering.
+**OpenAI Daybreak Blue — Approved participant in AI-assisted cybersecurity research and defensive security (December 2026).** My independent Project Robin Hood work helped lead to this personal, authorized-use approval.
 
 [LinkedIn](https://www.linkedin.com/in/david-moore-a6b627348/) · [Second Life Exchange LLC](https://secondlifeexchange.com/) · [Clinical AI portfolio](https://github.com/Davidumich1/clinical-ai-and-automation-portfolio)
 
 ## Featured project: JARVIS / Kindred
 
-My experimental **Round Table** is a modular agentic design: specialist perspectives for strategy, engineering, science, skepticism, creativity and human-centered review, combined with persistent memory, correction tracking and task continuity. The goal is better reasoning, transparent handoffs, and safer execution—with the human as final decision-maker. The public demonstration provides runnable examples of scope-bound receipts and independent review. This is orchestration and evaluation of existing models, not the training of a foundation model or a claim of consciousness.
+My experimental **Round Table** is a modular agentic design: specialist perspectives for strategy, engineering, science, skepticism, creativity and human-centered review, combined with persistent memory, correction tracking and task continuity. The goal is better reasoning, transparent handoffs, and safer execution—with the human as final decision-maker. The public demonstration provides runnable examples of scope-bound receipts and independent review.
 
 [Explore JARVIS / Kindred](https://github.com/Davidumich1/jarvis-kindred-agentic-ai)
 
@@ -35,5 +35,3 @@ My experimental **Round Table** is a modular agentic design: specialist perspect
 - Build small prototypes; evaluate evidence, failures, reliability, and human-review gates before expanding scope.
 - Preserve project continuity, auditability, data minimization and clear ownership.
 - Separate a candidate or proposal from a verified outcome; distinguish hypotheses from validated conclusions.
-
-The majority of the examples in these public repositories are AI-assisted, synthetic reference implementations prepared for this portfolio; Flip Clue preserves an existing original playable prototype. The seven newly created Python project examples collectively passed 33 local automated tests; the earlier clinical AI portfolio passed 12. No production deployment, independent clinical validation, completed commercial transaction, humanitarian delivery, or proven physical theory is implied by those tests. Private operational code, sensitive records and restricted security capabilities are deliberately excluded. No open-source license has been granted by these portfolio repositories.
